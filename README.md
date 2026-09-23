@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Eduardo 👋
 
-### Desenvolvedor Backend | Estágio em Fullstack na Procergs
+### Desenvolvedor Fullstack
 
 </div>
 
@@ -13,7 +13,7 @@ Desenvolvedor de sistemas focado em backend, com experiência na construção de
 ## 💼 Onde estou hoje
 
 - 🚀 **Desenvolvedor de Sistemas (Backend)** — atuando com Java, Spring Boot, Python e integração de LLMs (GPT-4o Mini, Whisper) para automação de processos em CRM.
-- 🏛️ **Estagiário Fullstack — Procergs** — desenvolvimento de serviços digitais para o cidadão com Angular e APIs REST.
+- 🏛️ **Desenvolvedor Fullstack — Procergs** — desenvolvimento de serviços digitais para o cidadão com Angular e APIs REST.
 - 🎓 Cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas** na Uninter.
 
 <br>
