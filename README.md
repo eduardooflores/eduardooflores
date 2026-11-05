@@ -13,8 +13,8 @@ Desenvolvedor de sistemas focado em backend, com experiência na construção de
 ## 💼 Onde estou hoje
 
 - 🚀 **Desenvolvedor de Sistemas (Backend)** — atuando com Java, Spring Boot, Python e integração de LLMs (GPT-4o Mini, Whisper) para automação de processos em CRM.
-- 🏛️ **Desenvolvedor Fullstack — Procergs** — desenvolvimento de serviços digitais para o cidadão com Angular e APIs REST.
-- 🎓 Cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas** na Uninter.
+- 🏛️ **Desenvolvedor Fullstack — Villela** — atuando como desenvolvedor com diferentes tecnologias.
+- 🎓 Cursado **Tecnólogo em Análise e Desenvolvimento de Sistemas** na Uninter.
 
 <br>
 
