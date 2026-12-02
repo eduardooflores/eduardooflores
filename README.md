@@ -6,7 +6,7 @@
 
 </div>
 
-Desenvolvedor de sistemas focado em backend, com experiência na construção de soluções escaláveis, integração de APIs e aplicação de Inteligência Artificial (LLMs) em processos de negócio. Atualmente atuo como desenvolvedor backend em uma empresa focada em logística, e como estagiário fullstack na Procergs, contribuindo com projetos de transformação digital do estado do RS.
+Desenvolvedor de sistemas focado em backend, com experiência na construção de soluções escaláveis, integração de APIs e aplicação de Inteligência Artificial (LLMs) em processos de negócio. Atualmente atuo como desenvolvedor fullstack na Villela, contribuindo com projetos de transformação digital.
 
 <br>
 
